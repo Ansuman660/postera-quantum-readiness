@@ -1,0 +1,17 @@
+services:
+  db:
+    image: postgres:16
+    environment: {POSTGRES_USER: postera, POSTGRES_PASSWORD: postera, POSTGRES_DB: postera}
+    volumes: [pgdata:/var/lib/postgresql/data]
+  backend:
+    build: {context: ., dockerfile: backend/Dockerfile}
+    environment:
+      DATABASE_URL: postgresql+asyncpg://postera:postera@db:5432/postera
+    depends_on: [db]
+    ports: ["8000:8000"]
+  frontend:
+    build: ./frontend
+    environment: {API_TARGET: "http://backend:8000"}
+    depends_on: [backend]
+    ports: ["5173:5173"]
+volumes: {pgdata: {}}
