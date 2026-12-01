@@ -79,5 +79,40 @@ The score is calculated as:
 Scan only websites you own or have permission to test.
 
 ⚫ Team
+Team Nodal
 
-TEAM NODAL
+Meet the team behind Postera: Post-Quantum Readiness Dashboard.
+
+Our Contributors
+
+1. Sushrita Gargari | Team Lead & Domain Lead
+
+Project planning and overall coordination.
+
+Domain research and problem analysis.
+
+Guiding the project's direction and objectives.
+
+2. Ansuman Panda | Technical Lead & Prototype Developer
+
+Prototype development and implementation.
+
+Technical architecture and integration.
+
+Bringing the project concepts into a working prototype.
+
+3. Vishal Prakash Sharma | Research & Technical Support
+
+Technology research and exploration.
+
+Testing and validation.
+
+Technical assistance and support.
+
+4. Sansriti Kumari | Documentation & Presentation Lead
+
+Project documentation.
+
+UI/UX support.
+
+Presentation and project communication.
